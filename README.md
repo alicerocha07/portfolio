@@ -4,6 +4,9 @@ Portfólio do meu 1º período de Ciência da Computação na **CESAR School**, 
 
 Ele conta a história de quem está começando na computação: experimentando áreas diferentes (jogos, programação, design, hardware e web), aprendendo a desenvolver projetos e descobrindo que tipo de profissional quer ser.
 
+🔗 **Site publicado:**
+[Portifólio] (https://mara768.github.io/portfolio/)
+
 🎮 **Meu jogo no Bitsy:** [UNRELEASED (remember)](https://maria-alice-rocha.itch.io/unreleased-remember), no itch.io
 
 ## Páginas
