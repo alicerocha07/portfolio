@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Links de estudo de Maria Alice Rocha de Alcantara: Python, web, Git, jogos, design, hardware e banco de dados.">
+  <title>Estudos | Portfólio de Maria Alice Rocha de Alcantara</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Sora:wght@500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Aplica o tema salvo antes de a página aparecer (evita piscar a cor errada).
+    try {
+      const temaSalvo = localStorage.getItem("tema");
+      const sistemaEscuro = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = temaSalvo || (sistemaEscuro ? "dark" : "light");
+    } catch (erro) {
+      document.documentElement.dataset.theme = "light";
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img class="logo-mark pixel-art" src="img/favicon.svg" alt="" width="28" height="28">Maria Alice</a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <ul id="menu-principal" class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="trajetoria.html">Trajetória</a></li>
+          <li><a href="estudos.html" aria-current="page">Estudos</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="icon-button theme-toggle" type="button" aria-pressed="false" aria-label="Tema escuro">
+        <svg class="icon-moon" viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6 1h4v1H6zM4 2h4v1H4zM3 3h4v1H3zM2 4h4v2H2zM1 6h4v3H1zM1 9h5v1H1zM2 10h5v1H2zM13 9h1v2h-1zM3 11h10v1H3zM4 12h8v1H4zM6 13h4v1H6z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M5 5h6v6H5zM7 0h2v3H7zM7 13h2v3H7zM0 7h3v2H0zM13 7h3v2h-3zM2 2h2v2H2zM12 2h2v2h-2zM2 12h2v2H2zM12 12h2v2h-2z"/></svg>
+      </button>
+      <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Menu">
+        <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M1 3h14v2H1zM1 7h14v2H1zM1 11h14v2H1z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <div class="page-header">
+      <h1>Links de estudo</h1>
+      <p class="lead">Os materiais que uso para aprender cada área. Busque um assunto ou filtre por categoria.</p>
+    </div>
+
+    <form class="study-tools" role="search" aria-label="Buscar links de estudo">
+      <div class="search-field">
+        <label for="busca">Buscar</label>
+        <input id="busca" type="search" placeholder="Ex.: flexbox, git, python" autocomplete="off">
+      </div>
+      <fieldset class="filter-group">
+        <legend>Categoria</legend>
+        <div class="filters">
+          <button class="filter-btn" type="button" data-filtro-categoria="todos" aria-pressed="true">Todos</button>
+          <button class="filter-btn" type="button" data-filtro-categoria="programacao" aria-pressed="false">Programação</button>
+          <button class="filter-btn" type="button" data-filtro-categoria="web" aria-pressed="false">Web</button>
+          <button class="filter-btn" type="button" data-filtro-categoria="git" aria-pressed="false">Git</button>
+          <button class="filter-btn" type="button" data-filtro-categoria="jogos" aria-pressed="false">Jogos</button>
+          <button class="filter-btn" type="button" data-filtro-categoria="design" aria-pressed="false">Design</button>
+          <button class="filter-btn" type="button" data-filtro-categoria="hardware" aria-pressed="false">Hardware</button>
+          <button class="filter-btn" type="button" data-filtro-categoria="banco-de-dados" aria-pressed="false">Banco de dados</button>
+        </div>
+      </fieldset>
+    </form>
+
+    <p id="contador-estudos" class="counter" aria-live="polite"></p>
+
+    <ul class="study-list">
+      <li class="study-item" data-categoria="programacao">
+        <a href="https://docs.python.org/pt-br/3/tutorial/">Tutorial oficial do Python</a><span class="tag tag-programacao">Programação</span>
+        <p>Guia oficial em português, do básico a módulos e classes.</p>
+      </li>
+      <li class="study-item" data-categoria="programacao">
+        <a href="https://www.cursoemvideo.com/">Curso em Vídeo</a><span class="tag tag-programacao">Programação</span>
+        <p>Cursos gratuitos de Python em português, com muitos exercícios.</p>
+      </li>
+      <li class="study-item" data-categoria="programacao">
+        <a href="https://www.w3schools.com/python/">W3Schools: Python</a><span class="tag tag-programacao">Programação</span>
+        <p>Exemplos curtos para testar direto no navegador.</p>
+      </li>
+      <li class="study-item" data-categoria="web">
+        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML">MDN: HTML</a><span class="tag tag-web">Web</span>
+        <p>Referência completa das tags, com exemplos.</p>
+      </li>
+      <li class="study-item" data-categoria="web">
+        <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript">MDN: JavaScript</a><span class="tag tag-web">Web</span>
+        <p>Guia e referência da linguagem.</p>
+      </li>
+      <li class="study-item" data-categoria="web">
+        <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/">CSS-Tricks: guia de Flexbox</a><span class="tag tag-web">Web</span>
+        <p>Todas as propriedades de Flexbox, com ilustrações.</p>
+      </li>
+      <li class="study-item" data-categoria="web">
+        <a href="https://css-tricks.com/snippets/css/complete-guide-grid/">CSS-Tricks: guia de Grid</a><span class="tag tag-web">Web</span>
+        <p>Referência visual de CSS Grid.</p>
+      </li>
+      <li class="study-item" data-categoria="web">
+        <a href="https://flexboxfroggy.com/#pt-br">Flexbox Froggy</a><span class="tag tag-web">Web</span>
+        <p>Jogo para treinar Flexbox ajudando sapos a chegar nas folhas.</p>
+      </li>
+      <li class="study-item" data-categoria="web">
+        <a href="https://cssgridgarden.com/#pt-br">Grid Garden</a><span class="tag tag-web">Web</span>
+        <p>Jogo para treinar CSS Grid regando uma horta.</p>
+      </li>
+      <li class="study-item" data-categoria="web">
+        <a href="https://validator.w3.org/">W3C Markup Validation Service</a><span class="tag tag-web">Web</span>
+        <p>Validador oficial de HTML, usado para conferir este site.</p>
+      </li>
+      <li class="study-item" data-categoria="git">
+        <a href="https://git-scm.com/book/pt-br/v2">Pro Git</a><span class="tag">Git</span>
+        <p>Livro gratuito sobre Git, em português.</p>
+      </li>
+      <li class="study-item" data-categoria="git">
+        <a href="https://docs.github.com/pt/pages">GitHub Pages</a><span class="tag">Git</span>
+        <p>Como publicar um site direto de um repositório.</p>
+      </li>
+      <li class="study-item" data-categoria="jogos">
+        <a href="https://docs.godotengine.org/en/stable/">Documentação da Godot</a><span class="tag tag-jogos">Jogos</span>
+        <p>Referência oficial da engine e do GDScript.</p>
+      </li>
+      <li class="study-item" data-categoria="jogos">
+        <a href="https://make.bitsy.org/">Bitsy</a><span class="tag tag-jogos">Jogos</span>
+        <p>Editor de jogos pequenos em pixel art, sem programar.</p>
+      </li>
+      <li class="study-item" data-categoria="jogos">
+        <a href="https://kenney.nl/assets">Kenney</a><span class="tag tag-jogos">Jogos</span>
+        <p>Sprites e sons gratuitos para protótipos.</p>
+      </li>
+      <li class="study-item" data-categoria="design">
+        <a href="https://help.figma.com/">Central de ajuda do Figma</a><span class="tag tag-design">Design</span>
+        <p>Tutoriais de frames, componentes e protótipos.</p>
+      </li>
+      <li class="study-item" data-categoria="design">
+        <a href="https://www.piskelapp.com/">Piskel</a><span class="tag tag-design">Design</span>
+        <p>Editor de pixel art e animações no navegador.</p>
+      </li>
+      <li class="study-item" data-categoria="hardware">
+        <a href="https://docs.arduino.cc/">Documentação do Arduino</a><span class="tag tag-hardware">Hardware</span>
+        <p>Referência das funções, como digitalWrite e analogWrite.</p>
+      </li>
+      <li class="study-item" data-categoria="hardware">
+        <a href="https://www.tinkercad.com/circuits">Tinkercad Circuits</a><span class="tag tag-hardware">Hardware</span>
+        <p>Simulador para montar e testar circuitos com Arduino.</p>
+      </li>
+      <li class="study-item" data-categoria="banco-de-dados">
+        <a href="https://dev.mysql.com/doc/">Documentação do MySQL</a><span class="tag">Banco de dados</span>
+        <p>Referência oficial, que estou começando a estudar.</p>
+      </li>
+      <li class="study-item" data-categoria="banco-de-dados">
+        <a href="https://www.w3schools.com/sql/">W3Schools: SQL</a><span class="tag">Banco de dados</span>
+        <p>Comandos de SQL com exemplos interativos.</p>
+      </li>
+    </ul>
+    <p id="sem-resultados" class="empty" hidden>Nenhum link encontrado. Tente outra palavra ou escolha a categoria Todos.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="ano-atual">2026</span> Maria Alice Rocha de Alcantara. Feito com HTML, CSS e JavaScript. Cores da paleta Sweetie 16, de GrafxKid.</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/mara768">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/maria-alice-rocha-de-alcantara-058291428">LinkedIn</a></li>
+        <li><a href="https://maria-alice-rocha.itch.io">itch.io</a></li>
+        <li><a href="#topo">Voltar ao topo</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trajetória de Maria Alice Rocha de Alcantara: tecnologias e ferramentas, experiências como o REC'n'Play e formação na CESAR School e no ILAC.">
+  <title>Trajetória | Portfólio de Maria Alice Rocha de Alcantara</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Sora:wght@500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Aplica o tema salvo antes de a página aparecer (evita piscar a cor errada).
+    try {
+      const temaSalvo = localStorage.getItem("tema");
+      const sistemaEscuro = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = temaSalvo || (sistemaEscuro ? "dark" : "light");
+    } catch (erro) {
+      document.documentElement.dataset.theme = "light";
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img class="logo-mark pixel-art" src="img/favicon.svg" alt="" width="28" height="28">Maria Alice</a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <ul id="menu-principal" class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="trajetoria.html" aria-current="page">Trajetória</a></li>
+          <li><a href="estudos.html">Estudos</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="icon-button theme-toggle" type="button" aria-pressed="false" aria-label="Tema escuro">
+        <svg class="icon-moon" viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6 1h4v1H6zM4 2h4v1H4zM3 3h4v1H3zM2 4h4v2H2zM1 6h4v3H1zM1 9h5v1H1zM2 10h5v1H2zM13 9h1v2h-1zM3 11h10v1H3zM4 12h8v1H4zM6 13h4v1H6z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M5 5h6v6H5zM7 0h2v3H7zM7 13h2v3H7zM0 7h3v2H0zM13 7h3v2h-3zM2 2h2v2H2zM12 2h2v2h-2zM2 12h2v2H2zM12 12h2v2h-2z"/></svg>
+      </button>
+      <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Menu">
+        <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M1 3h14v2H1zM1 7h14v2H1zM1 11h14v2H1z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <div class="page-header">
+      <h1>Trajetória</h1>
+      <p class="lead">As ferramentas que fui conhecendo, as experiências que me marcaram e a minha formação até aqui.</p>
+    </div>
+
+    <section class="section" id="tecnologias" aria-labelledby="titulo-tecnologias">
+      <h2 id="titulo-tecnologias">Tecnologias e ferramentas</h2>
+      <p class="section-intro">Separei o que já usei em projetos do que ainda estou estudando.</p>
+      <ul class="legend">
+        <li><span class="swatch" aria-hidden="true"></span>Já usei em projetos</li>
+        <li><span class="swatch swatch-learning" aria-hidden="true"></span>Estou estudando</li>
+      </ul>
+
+      <div class="skill-groups">
+        <div>
+          <h3>Programação</h3>
+          <ul class="skill-list">
+            <li class="skill">Python</li>
+            <li class="skill">HTML</li>
+            <li class="skill">CSS</li>
+            <li class="skill">JavaScript <small>(iniciante)</small></li>
+            <li class="skill">GDScript <small>(iniciante)</small></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Design e desenvolvimento</h3>
+          <ul class="skill-list">
+            <li class="skill">Figma</li>
+            <li class="skill">Piskel</li>
+            <li class="skill">Bitsy</li>
+            <li class="skill">Godot Engine</li>
+            <li class="skill">Arduino</li>
+            <li class="skill">VS Code</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Outros conhecimentos</h3>
+          <ul class="skill-list">
+            <li class="skill">Git e GitHub</li>
+            <li class="skill skill-learning">MySQL <span class="sr-only">(estudando)</span></li>
+            <li class="skill">Inglês avançado</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experiencias" aria-labelledby="titulo-experiencias">
+      <h2 id="titulo-experiencias">Experiências</h2>
+      <p class="section-intro">O que vivi fora da sala de aula e o que levo de cada experiência.</p>
+
+      <article class="event" aria-labelledby="titulo-recnplay">
+        <div>
+          <h3 id="titulo-recnplay">REC'n'Play 2026</h3>
+          <p class="meta">Bairro do Recife, de 11 a 14 de novembro de 2026, com <a href="#certificado-recnplay">certificado de participação</a> de 14 horas</p>
+          <p>Fui à 8ª edição do REC'n'Play, festival gratuito de tecnologia, empreendedorismo e economia criativa realizado pelo Porto Digital e pelo Sebrae Pernambuco. O tema deste ano foi “O Futuro Nasce Aqui”.</p>
+          <p>Ouvir profissionais contando seus caminhos me ajudou a ver quantas formas existem de trabalhar com tecnologia, de jogos a empreendedorismo.</p>
+        </div>
+      </article>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Outras experiências</caption>
+          <thead>
+            <tr>
+              <th scope="col">Experiência</th>
+              <th scope="col">O que desenvolvi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Curso de inglês no ILAC, em Toronto</th>
+              <td>Inglês avançado e uma experiência internacional, com <a href="#certificado-ilac">certificado</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Bitsy Jam IC 2026.2</th>
+              <td>Criação e publicação de um jogo em dupla, o <a href="https://maria-alice-rocha.itch.io/unreleased-remember">UNRELEASED (remember)</a>, no itch.io</td>
+            </tr>
+            <tr>
+              <th scope="row">Projetos em equipe</th>
+              <td>Colaboração, comunicação e organização, no Projeto 1 (Segurança no Transporte Público), no SentinelaLog e no UNRELEASED (remember)</td>
+            </tr>
+            <tr>
+              <th scope="row">Atividades acadêmicas</th>
+              <td>Resolução de problemas e desenvolvimento de projetos</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="formacao" aria-labelledby="titulo-formacao">
+      <h2 id="titulo-formacao">Formação e certificados</h2>
+      <ul class="timeline">
+        <li class="timeline-item">
+          <h3>Bacharelado em Ciência da Computação</h3>
+          <p class="meta">CESAR School, Recife. Desde <time datetime="2026">2026</time>, cursando o 1º período.</p>
+          <p>Disciplinas do 1º período:</p>
+          <ul class="inline-list">
+            <li class="tag">Fundamentos de Programação</li>
+            <li class="tag">Introdução à Computação</li>
+            <li class="tag">Matemática para Computação</li>
+            <li class="tag">Sistemas Digitais</li>
+            <li class="tag">Fundamentos de Projetos 1</li>
+            <li class="tag">Projeto 1</li>
+          </ul>
+        </li>
+        <li class="timeline-item" id="certificado-recnplay">
+          <h3>Certificado de participação no REC'n'Play 2026</h3>
+          <p class="meta">Porto Digital e Sebrae Pernambuco. Bairro do Recife, de 11 a 14 de novembro de 2026, com carga horária de 14 horas.</p>
+          <a class="certificate-thumb" href="img/certificado-recnplay-2026.webp">
+            <img src="img/certificado-recnplay-2026.webp" alt="Certificado de participação de Maria Alice Rocha de Alcantara na 8ª edição do Festival REC'n'Play, de 11 a 14 de novembro de 2026, com carga horária de 14 horas" width="1684" height="958" loading="lazy">
+          </a>
+          <p class="meta">Código de verificação 6VMF 3I6X 8XHN, em <a href="https://certificate.jalanlive.com">certificate.jalanlive.com</a></p>
+        </li>
+        <li class="timeline-item" id="certificado-ilac">
+          <h3>Curso de inglês na ILAC</h3>
+          <p class="meta">English Program, nível Advanced (Level 13). ILAC (International Language Academy of Canada), Toronto, Canadá. Concluído em <time datetime="2026-07-31">31 de julho de 2026</time>.</p>
+          <p>Além de evoluir no idioma, convivi com pessoas de diferentes partes do mundo e ganhei confiança para usar o inglês em contextos acadêmicos e profissionais.</p>
+          <a class="certificate-thumb" href="img/certificado-ilac-2026.webp">
+            <img src="img/certificado-ilac-2026.webp" alt="Certificado da ILAC: Maria Alice Rocha de Alcantara concluiu o English Program, nível Advanced (Level 13), em 31 de julho de 2026" width="800" height="618" loading="lazy">
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="ano-atual">2026</span> Maria Alice Rocha de Alcantara. Feito com HTML, CSS e JavaScript. Cores da paleta Sweetie 16, de GrafxKid.</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/mara768">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/maria-alice-rocha-de-alcantara-058291428">LinkedIn</a></li>
+        <li><a href="https://maria-alice-rocha.itch.io">itch.io</a></li>
+        <li><a href="#topo">Voltar ao topo</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

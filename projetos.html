@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projetos de Maria Alice Rocha de Alcantara no 1º período de Ciência da Computação: Segurança no Transporte Público, o jogo UNRELEASED (remember), o SentinelaLog em Python, Arduino e web.">
+  <title>Projetos | Portfólio de Maria Alice Rocha de Alcantara</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Sora:wght@500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Aplica o tema salvo antes de a página aparecer (evita piscar a cor errada).
+    try {
+      const temaSalvo = localStorage.getItem("tema");
+      const sistemaEscuro = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = temaSalvo || (sistemaEscuro ? "dark" : "light");
+    } catch (erro) {
+      document.documentElement.dataset.theme = "light";
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img class="logo-mark pixel-art" src="img/favicon.svg" alt="" width="28" height="28">Maria Alice</a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <ul id="menu-principal" class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html" aria-current="page">Projetos</a></li>
+          <li><a href="trajetoria.html">Trajetória</a></li>
+          <li><a href="estudos.html">Estudos</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="icon-button theme-toggle" type="button" aria-pressed="false" aria-label="Tema escuro">
+        <svg class="icon-moon" viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6 1h4v1H6zM4 2h4v1H4zM3 3h4v1H3zM2 4h4v2H2zM1 6h4v3H1zM1 9h5v1H1zM2 10h5v1H2zM13 9h1v2h-1zM3 11h10v1H3zM4 12h8v1H4zM6 13h4v1H6z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M5 5h6v6H5zM7 0h2v3H7zM7 13h2v3H7zM0 7h3v2H0zM13 7h3v2h-3zM2 2h2v2H2zM12 2h2v2h-2zM2 12h2v2H2zM12 12h2v2h-2z"/></svg>
+      </button>
+      <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Menu">
+        <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M1 3h14v2H1zM1 7h14v2H1zM1 11h14v2H1z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <div class="page-header">
+      <h1>Projetos</h1>
+      <p class="lead">O que construí no 1º período, do meu primeiro jogo publicado ao circuito com Arduino, e o que aprendi em cada projeto.</p>
+      <div class="filters" role="group" aria-label="Filtrar projetos por área">
+        <button class="filter-btn" type="button" data-filtro-area="todos" aria-pressed="true">Todos</button>
+        <button class="filter-btn" type="button" data-filtro-area="jogos" aria-pressed="false">Jogos</button>
+        <button class="filter-btn" type="button" data-filtro-area="programacao" aria-pressed="false">Programação</button>
+        <button class="filter-btn" type="button" data-filtro-area="hardware" aria-pressed="false">Hardware</button>
+        <button class="filter-btn" type="button" data-filtro-area="web" aria-pressed="false">Web</button>
+        <button class="filter-btn" type="button" data-filtro-area="design" aria-pressed="false">Design</button>
+      </div>
+      <p id="contador-projetos" class="counter" aria-live="polite"></p>
+    </div>
+
+    <!-- ===================== ARTEFATO DO PROJETO 1 ===================== -->
+    <section class="project-group" id="grupo-projeto-1" aria-labelledby="titulo-grupo-projeto-1">
+      <h2 id="titulo-grupo-projeto-1">Artefato do Projeto 1</h2>
+      <p class="section-intro">O projeto que desenvolvi em equipe na disciplina Projeto 1, do 1º período da CESAR School.</p>
+
+      <article class="project" id="projeto-1" data-areas="web" aria-labelledby="titulo-projeto-1">
+        <figure class="project-media">
+          <img src="img/projeto1-site.webp" alt="Página inicial do site do projeto Segurança no Transporte Público, com o título sobre uma foto de ônibus e a seção O Problema" width="800" height="450" loading="lazy">
+        </figure>
+        <div class="project-body">
+          <ul class="tags">
+            <li class="tag">Projeto 1</li>
+            <li class="tag tag-web">Web</li>
+            <li class="tag tag-status">Em equipe</li>
+          </ul>
+          <h3 id="titulo-projeto-1">Segurança no Transporte Público</h3>
+          <p>Projeto do Grupo 12 na disciplina Projeto 1. O grupo apresentou a proposta em um site feito no Google Sites, com partes montadas em HTML e CSS.</p>
+
+          <h4>O problema</h4>
+          <p>A segurança no transporte público é um desafio que afeta milhões de passageiros todos os dias. Situações de risco, dificuldades de comunicação e a falta de recursos adequados podem comprometer a experiência e o bem-estar de quem usa o transporte.</p>
+
+          <h4>Objetivos</h4>
+          <ul>
+            <li><strong>Segurança:</strong> reduzir situações de risco, para que os passageiros façam seus deslocamentos com mais tranquilidade.</li>
+            <li><strong>Comunicação:</strong> facilitar o registro de ocorrências, para que informações importantes sejam transmitidas de forma rápida e eficiente.</li>
+            <li><strong>Tecnologia:</strong> usar recursos tecnológicos para apoiar a prevenção, a identificação e a resposta a situações que comprometam a segurança.</li>
+          </ul>
+
+          <p class="project-links">
+            <a class="button button-quiet" href="https://sites.google.com/cesar.school/teste-projeto-12/home">Ver o site do projeto</a>
+          </p>
+          <p class="meta">O site só abre com uma conta da CESAR School.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================== DESENVOLVIMENTO ===================== -->
+    <section class="project-group" id="desenvolvimento" aria-labelledby="titulo-desenvolvimento">
+      <h2 id="titulo-desenvolvimento">Desenvolvimento</h2>
+      <p class="section-intro">Projetos em que escrevi código, do sistema em Python ao circuito com Arduino.</p>
+
+      <article class="project" id="sentinelalog" data-areas="programacao" aria-labelledby="titulo-sentinelalog">
+        <figure class="project-media">
+          <!-- Troque por um print do programa rodando (ex.: img/sentinelalog.png) -->
+          <img src="img/sentinelalog.svg" alt="Terminal mostrando o menu do sistema SentinelaLog" width="640" height="400" loading="lazy">
+        </figure>
+        <div class="project-body">
+          <ul class="tags">
+            <li class="tag tag-programacao">Programação</li>
+            <li class="tag tag-status">Em equipe</li>
+          </ul>
+          <h3 id="titulo-sentinelalog">SentinelaLog</h3>
+          <p>Sistema de terminal em Python, feito em grupo na disciplina Fundamentos de Programação, para monitorar os acessos a um laboratório e identificar comportamentos fora do normal.</p>
+
+          <h4>Funcionalidades</h4>
+          <ul>
+            <li>Cadastro, consulta, edição e remoção de usuários (CRUD)</li>
+            <li>Login com controle de acesso</li>
+            <li>Análise de risco dos acessos</li>
+            <li>Log de auditoria com o registro das operações</li>
+            <li>Menus interativos no terminal</li>
+          </ul>
+
+          <h4>O que aprendi</h4>
+          <p>A organizar um programa maior em funções, a dividir o trabalho com o grupo e a documentar o sistema com um manual do usuário e uma apresentação.</p>
+
+        </div>
+      </article>
+
+      <article class="project" id="exercicios" data-areas="programacao" aria-labelledby="titulo-exercicios">
+        <figure class="project-media">
+          <img src="img/python.svg" alt="Editor de código com um exercício em Python aberto" width="640" height="400" loading="lazy">
+        </figure>
+        <div class="project-body">
+          <ul class="tags">
+            <li class="tag tag-programacao">Programação</li>
+          </ul>
+          <h3 id="titulo-exercicios">Exercícios em Python</h3>
+          <p>Três exercícios de Fundamentos de Programação e a lógica que usei em cada um. Juntos, eles praticam entrada e processamento de dados, condicionais e repetição, listas e matrizes, e leitura e escrita de arquivos .txt e .csv.</p>
+
+          <!-- EXEMPLO: troque pelo código de um exercício seu -->
+          <details class="code-details">
+            <summary>Jogo de adivinhação: condicionais e repetição</summary>
+            <pre class="code-block"><code>import random
+
+numero = random.randint(1, 10)
+palpite = 0
+tentativas = 0
+
+while palpite != numero:
+    palpite = int(input("Adivinhe o número (1 a 10): "))
+    tentativas += 1
+    if palpite &lt; numero:
+        print("Mais alto!")
+    elif palpite &gt; numero:
+        print("Mais baixo!")
+
+print(f"Acertou em {tentativas} tentativas!")</code></pre>
+            <p class="logic"><strong>A lógica:</strong> o <code>while</code> repete enquanto o palpite for diferente do número sorteado. A cada volta, o <code>if</code> e o <code>elif</code> comparam os dois números para dar uma dica, e o contador soma mais uma tentativa.</p>
+          </details>
+
+          <!-- EXEMPLO: troque pelo código de um exercício seu -->
+          <details class="code-details">
+            <summary>Média da turma: listas e matrizes</summary>
+            <pre class="code-block"><code>notas = [
+    [7.5, 8.0, 9.0],
+    [6.0, 5.5, 7.0],
+    [9.5, 10.0, 8.5],
+]
+
+for i, linha in enumerate(notas):
+    media = sum(linha) / len(linha)
+    situacao = "Aprovado" if media &gt;= 7 else "Recuperação"
+    print(f"Aluno {i + 1}: média {media:.1f} ({situacao})")</code></pre>
+            <p class="logic"><strong>A lógica:</strong> cada linha da matriz guarda as notas de um aluno. O <code>for</code> percorre as linhas, <code>sum()</code> dividido por <code>len()</code> dá a média, e uma condição define a situação.</p>
+          </details>
+
+          <!-- EXEMPLO: troque pelo código de um exercício seu -->
+          <details class="code-details">
+            <summary>Lista de compras: arquivos .csv</summary>
+            <pre class="code-block"><code>import csv
+
+with open("compras.csv", "a", newline="", encoding="utf-8") as arquivo:
+    escritor = csv.writer(arquivo)
+    escritor.writerow([input("Item: "), input("Quantidade: ")])
+
+with open("compras.csv", encoding="utf-8") as arquivo:
+    for item, quantidade in csv.reader(arquivo):
+        print(f"{quantidade}x {item}")</code></pre>
+            <p class="logic"><strong>A lógica:</strong> abro o arquivo no modo <code>"a"</code> para acrescentar uma linha sem apagar as anteriores. Depois leio tudo com <code>csv.reader</code> e mostro um item por linha.</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="project" id="arduino" data-areas="hardware" aria-labelledby="titulo-arduino">
+        <figure class="project-media">
+          <!-- Troque por uma foto do seu circuito (ex.: img/arduino.jpg) -->
+          <img src="img/arduino.svg" alt="Placa Arduino ligada a uma protoboard com três LEDs acesos" width="640" height="400" loading="lazy">
+        </figure>
+        <div class="project-body">
+          <ul class="tags">
+            <li class="tag tag-hardware">Hardware</li>
+          </ul>
+          <h3 id="titulo-arduino">Projeto com Arduino</h3>
+          <p>Meu contato com hardware: montar o circuito, escrever o código e ver o resultado acontecer fora da tela.</p>
+
+          <h4>O que pratiquei</h4>
+          <ul>
+            <li>Montagem de circuito eletrônico na protoboard</li>
+            <li>Uso de LEDs e sensores</li>
+            <li>Entradas e saídas digitais</li>
+            <li>PWM e controle de luminosidade</li>
+          </ul>
+
+          <p>O Arduino não muda a tensão do pino aos poucos: ele liga e desliga o pino muito rápido. Quanto mais tempo o pino fica ligado em cada ciclo, mais forte o LED parece.</p>
+
+          <figure class="pwm">
+            <figcaption>Simulador de PWM: arraste o controle para mudar o brilho do LED</figcaption>
+            <div class="pwm-led" aria-hidden="true"></div>
+            <div class="pwm-controls">
+              <label for="pwm-valor">Valor enviado com analogWrite (0 a 255)</label>
+              <input id="pwm-valor" type="range" min="0" max="255" value="128">
+              <div class="pwm-wave" aria-hidden="true"></div>
+              <output id="pwm-saida" for="pwm-valor">128 de 255: o pino fica ligado 50% do tempo.</output>
+              <code class="pwm-code">analogWrite(9, <span id="pwm-codigo">128</span>);</code>
+            </div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project" id="web" data-areas="web" aria-labelledby="titulo-web">
+        <figure class="project-media">
+          <img src="img/web.svg" alt="Janela de navegador com o layout de uma página web" width="640" height="400" loading="lazy">
+        </figure>
+        <div class="project-body">
+          <ul class="tags">
+            <li class="tag tag-web">Web</li>
+            <li class="tag tag-status">Experimentos</li>
+          </ul>
+          <h3 id="titulo-web">Experimentos web</h3>
+          <p>Ainda não é um projeto fechado: é onde testo o que estou aprendendo de desenvolvimento web. Este portfólio é o meu maior experimento até agora.</p>
+          <ul>
+            <li>Primeiros contatos com HTML</li>
+            <li>Estrutura de páginas com tags semânticas</li>
+            <li>Layout com Flexbox e Grid</li>
+            <li>Introdução ao JavaScript</li>
+            <li>Uso do VS Code e do GitHub</li>
+          </ul>
+          <p class="project-links">
+            <a class="button button-quiet" href="https://github.com/mara768/portfolio">Ver o código deste site</a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================== DESIGN E CRIATIVIDADE ===================== -->
+    <section class="project-group" id="design-criatividade" aria-labelledby="titulo-design-criatividade">
+      <h2 id="titulo-design-criatividade">Design e criatividade</h2>
+      <p class="section-intro">Não me interessa só fazer o código funcionar. Também me importo com a experiência, a aparência e a ideia por trás do produto, e este projeto mostra esse lado.</p>
+
+      <article class="project" id="bitsy" data-areas="jogos design" aria-labelledby="titulo-bitsy">
+        <figure class="project-media">
+          <img src="img/unreleased-remember.webp" alt="Cena do jogo UNRELEASED (remember): sala de prisão com celas, fantasmas e a mensagem A chave abre a cela!" width="592" height="580" loading="lazy">
+        </figure>
+        <div class="project-body">
+          <ul class="tags">
+            <li class="tag tag-jogos">Jogos</li>
+            <li class="tag tag-design">Design</li>
+            <li class="tag tag-status">Em dupla</li>
+          </ul>
+          <h3 id="titulo-bitsy">UNRELEASED (remember)</h3>
+          <p>Meu primeiro jogo publicado, feito no Bitsy em dupla com Maria Clara Freitas para a Bitsy Jam IC 2026.2. É uma ficção interativa de mistério: você desperta numa prisão estranha, sem lembrar quem é nem como chegou ali, explora as celas, conversa com outros fantasmas e procura pistas para recuperar suas lembranças.</p>
+          <p>Foi aqui que a história do Unreleased começou. Agora estou dando os primeiros passos para contá-la em uma versão maior na Godot, que ainda está no início.</p>
+
+          <h4>O que pratiquei</h4>
+          <ul>
+            <li>Criação de um jogo com uma ferramenta no-code</li>
+            <li>Construção de ambientes em pixel art</li>
+            <li>Narrativa interativa</li>
+            <li>Escolhas e finais alternativos</li>
+          </ul>
+
+          <p class="project-links">
+            <a class="button" href="https://maria-alice-rocha.itch.io/unreleased-remember">Jogar no itch.io</a>
+          </p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="ano-atual">2026</span> Maria Alice Rocha de Alcantara. Feito com HTML, CSS e JavaScript. Cores da paleta Sweetie 16, de GrafxKid.</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/mara768">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/maria-alice-rocha-de-alcantara-058291428">LinkedIn</a></li>
+        <li><a href="https://maria-alice-rocha.itch.io">itch.io</a></li>
+        <li><a href="#topo">Voltar ao topo</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
