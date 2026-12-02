@@ -5,7 +5,7 @@ Portfólio do meu 1º período de Ciência da Computação na **CESAR School**, 
 Ele conta a história de quem está começando na computação: experimentando áreas diferentes (jogos, programação, design, hardware e web), aprendendo a desenvolver projetos e descobrindo que tipo de profissional quer ser.
 
 🔗 **Site publicado:**
-[Portifólio] (https://mara768.github.io/portfolio/)
+[Portifólio] (https://github.com/alicerocha07/portfolio)
 
 🎮 **Meu jogo no Bitsy:** [UNRELEASED (remember)](https://maria-alice-rocha.itch.io/unreleased-remember), no itch.io
 
@@ -53,7 +53,7 @@ portfolio/
 
 Não precisa instalar nada:
 
-1. Clone o repositório: `git clone https://github.com/mara768/portfolio.git`
+1. Clone o repositório: `git clone https://github.com/alicerocha07/portfolio`
 2. Abra o `index.html` no navegador.
 
 ## Tecnologias
@@ -70,4 +70,4 @@ Não precisa instalar nada:
 ## Autora
 
 **Maria Alice Rocha de Alcantara**, estudante de Ciência da Computação na CESAR School.
-[GitHub](https://github.com/mara768) · [LinkedIn](https://www.linkedin.com/in/maria-alice-rocha-de-alcantara-058291428)
+[GitHub](https://github.com/alicerocha07) · [LinkedIn](https://www.linkedin.com/in/maria-alice-rocha-de-alcantara-058291428)

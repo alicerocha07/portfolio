@@ -1,23 +1,12 @@
-// =========================================================
-// Portfólio de Maria Alice Rocha de Alcantara — recursos em JavaScript
-// 1. Tema claro/escuro (o navegador lembra a escolha)
-// 2. Menu para celular
-// 3. Filtro de projetos por área (página Projetos)
-// 4. Simulador de PWM do projeto com Arduino (página Projetos)
-// 5. Busca e filtro dos links de estudo (página Estudos)
-// 6. Ano atual no rodapé
-// =========================================================
-
-// Salva a preferência sem quebrar a página se o navegador bloquear o armazenamento.
 function salvarPreferencia(chave, valor) {
   try {
     localStorage.setItem(chave, valor);
   } catch (erro) {
-    // Sem armazenamento disponível: a escolha vale só para esta visita.
+    
   }
 }
 
-// ---------- 1. Tema claro/escuro ----------
+
 const botaoTema = document.querySelector(".theme-toggle");
 
 function atualizarBotaoTema() {
@@ -35,7 +24,7 @@ if (botaoTema) {
   });
 }
 
-// ---------- 2. Menu para celular ----------
+
 const botaoMenu = document.querySelector(".menu-toggle");
 const menu = document.getElementById("menu-principal");
 
@@ -46,7 +35,7 @@ if (botaoMenu && menu) {
   });
 }
 
-// ---------- 3. Filtro de projetos por área ----------
+
 const botoesArea = document.querySelectorAll("[data-filtro-area]");
 const projetos = document.querySelectorAll("[data-areas]");
 const gruposProjetos = document.querySelectorAll(".project-group");
@@ -72,7 +61,7 @@ function filtrarProjetos(area) {
     }
   });
 
-  // Esconde o grupo inteiro (título e introdução) quando nenhum projeto dele aparece.
+  
   gruposProjetos.forEach((grupo) => {
     grupo.hidden = grupo.querySelector("[data-areas]:not([hidden])") === null;
   });
@@ -100,7 +89,6 @@ if (botoesArea.length > 0) {
   filtrarProjetos(areaValida ? areaDaUrl : "todos");
 }
 
-// ---------- 4. Simulador de PWM ----------
 const controlePwm = document.getElementById("pwm-valor");
 
 if (controlePwm) {
@@ -120,7 +108,7 @@ if (controlePwm) {
   atualizarPwm();
 }
 
-// ---------- 5. Busca e filtro dos links de estudo ----------
+
 const campoBusca = document.getElementById("busca");
 const botoesCategoria = document.querySelectorAll("[data-filtro-categoria]");
 const itensEstudo = document.querySelectorAll(".study-item");
@@ -162,14 +150,14 @@ if (itensEstudo.length > 0) {
 
   if (campoBusca) {
     campoBusca.addEventListener("input", atualizarEstudos);
-    // Impede que o Enter recarregue a página.
+    
     campoBusca.form.addEventListener("submit", (evento) => evento.preventDefault());
   }
 
   atualizarEstudos();
 }
 
-// ---------- 6. Ano atual no rodapé ----------
+
 document.querySelectorAll(".ano-atual").forEach((elemento) => {
   elemento.textContent = new Date().getFullYear();
 });
