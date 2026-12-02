@@ -70,4 +70,4 @@ Não precisa instalar nada:
 ## Autora
 
 **Maria Alice Rocha de Alcantara**, estudante de Ciência da Computação na CESAR School.
-[GitHub](https://github.com/mara768) · [LinkedIn](https://www.linkedin.com/in/maria-alice-rocha-de-alcantara-058291428)
+[GitHub](https://github.com/alicerocha07) · [LinkedIn](https://www.linkedin.com/in/maria-alice-rocha-de-alcantara-058291428)
