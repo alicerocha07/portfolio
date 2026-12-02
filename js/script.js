@@ -2,10 +2,8 @@ function salvarPreferencia(chave, valor) {
   try {
     localStorage.setItem(chave, valor);
   } catch (erro) {
-    
   }
 }
-
 
 const botaoTema = document.querySelector(".theme-toggle");
 
@@ -24,7 +22,6 @@ if (botaoTema) {
   });
 }
 
-
 const botaoMenu = document.querySelector(".menu-toggle");
 const menu = document.getElementById("menu-principal");
 
@@ -34,7 +31,6 @@ if (botaoMenu && menu) {
     botaoMenu.setAttribute("aria-expanded", String(aberto));
   });
 }
-
 
 const botoesArea = document.querySelectorAll("[data-filtro-area]");
 const projetos = document.querySelectorAll("[data-areas]");
@@ -61,7 +57,6 @@ function filtrarProjetos(area) {
     }
   });
 
-  
   gruposProjetos.forEach((grupo) => {
     grupo.hidden = grupo.querySelector("[data-areas]:not([hidden])") === null;
   });
@@ -107,7 +102,6 @@ if (controlePwm) {
   controlePwm.addEventListener("input", atualizarPwm);
   atualizarPwm();
 }
-
 
 const campoBusca = document.getElementById("busca");
 const botoesCategoria = document.querySelectorAll("[data-filtro-categoria]");
@@ -156,7 +150,6 @@ if (itensEstudo.length > 0) {
 
   atualizarEstudos();
 }
-
 
 document.querySelectorAll(".ano-atual").forEach((elemento) => {
   elemento.textContent = new Date().getFullYear();
